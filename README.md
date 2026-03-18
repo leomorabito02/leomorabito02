@@ -43,10 +43,13 @@ Currently seeking opportunities to contribute to real-world projects, applying s
   <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
 </div>
 
-#### Databases
+#### Databases & Analytics
 <div align="center">
+  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL" />
   <img src="https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </div>
 
 #### Messaging
@@ -61,6 +64,7 @@ Currently seeking opportunities to contribute to real-world projects, applying s
 * Developed a web application to digitize the sales workflow for a social organization.
 * **Live Demo:** [ecos-ventas-pizzas.netlify.app](https://ecos-ventas-pizzas.netlify.app/)
 * **Stack:** MySQL, Golang, JavaScript, Docker, Google Cloud, CI/CD, APIs, MVC architecture, Netlify.
+
 #### 📈 [Fixed Income & Investment Calculator](https://github.com/leomorabito02/Calculo-tasa)
 * Frontend application designed for financial analysis, featuring tools to calculate investment returns, simulate compound interest, and compare yields between traditional fixed-term deposits and virtual wallets.
 * Implements efficient client-side data persistence utilizing Local Storage to maintain a comprehensive history of user calculations.
@@ -75,7 +79,7 @@ Currently seeking opportunities to contribute to real-world projects, applying s
 * Designed and implemented a microservices architecture using Go and Docker.
 * Integrated external APIs (Amadeus) and implemented caching strategies.
 * Implemented asynchronous communication using RabbitMQ and JWT-based authentication.
-* **Stack:** MySQL, Golang, JavaScript, Docker, APIs, MVC architecture.
+* **Stack:** MySQL, Golang, JavaScript, Docker, APIs.
 
 ### 📬 Contact & Links
 * **LinkedIn:** [leonardo-morabito](https://linkedin.com/in/leonardo-morabito)
