@@ -79,7 +79,7 @@ Currently seeking opportunities to contribute to real-world projects, applying s
 * Designed and implemented a microservices architecture using Go and Docker.
 * Integrated external APIs (Amadeus) and implemented caching strategies.
 * Implemented asynchronous communication using RabbitMQ and JWT-based authentication.
-* **Stack:** MySQL, Golang, JavaScript, Docker, APIs.
+* **Stack:** MySQL, Golang, RabbitMq, React, Cache, JavaScript, Docker, APIs.
 
 ### 📬 Contact & Links
 * **LinkedIn:** [leonardo-morabito](https://linkedin.com/in/leonardo-morabito)
