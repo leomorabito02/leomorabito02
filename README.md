@@ -62,7 +62,7 @@ Currently seeking opportunities to contribute to real-world projects, applying s
 
 #### 🍕 [Sales Management System](https://github.com/leomorabito02/pizzas-ecos) (2026)
 * Developed a web application to digitize the sales workflow for a social organization.
-* **Live Demo:** [ecos-ventas-pizzas.netlify.app](https://ecos-ventas-pizzas.netlify.app/)
+* **Live Demo:** [qa-ecos-ventas-pizzas.netlify.app](https://qa-ecos-ventas-pizzas.netlify.app/)
 * **Stack:** MySQL, Golang, JavaScript, Docker, Google Cloud, CI/CD, APIs, MVC architecture, Netlify.
 
 #### 📈 [Fixed Income & Investment Calculator](https://github.com/leomorabito02/Calculo-tasa)
